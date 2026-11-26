@@ -559,6 +559,8 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--serif); font-weight: 400; }
 .entries li { padding: 22px 0; border-bottom: 1px dotted #b3b0a2; }
 .entries .time { display: block; font-size: 14px; color: var(--muted); }
 .entries .time.hide { display: none; }
+.news-group.hidden { display: none; }
+.side-list li.hidden { display: none; }
 .entries strong {
   display: block;
   margin: 2px 0;
