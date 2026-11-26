@@ -1,0 +1,21 @@
+首页各区块侧边背景图片的来源与授权
+========================================
+
+以下图片均下载自 Unsplash（https://unsplash.com），下载时（2026-11-15）图片页面
+均标明 “Free to use under the Unsplash License”。该许可允许免费用于商业及非商业
+用途，无需署名（许可全文：https://unsplash.com/license）。均非 Unsplash+ 付费图片。
+
+网页中图片经 CSS 转为黑白并渐隐，文件本身未作修改（仅由 Unsplash 按宽度缩放压缩）。
+
+文件                  所在区块      摄影者              图片页面
+art-hero.jpg          首屏          Jimmy Liu           https://unsplash.com/photos/AZF18fCRkSc
+art-figure.jpg        执业年份      Pawel Czerwinski    https://unsplash.com/photos/yKVBAM-gKJo
+art-about.jpg         律师简介      Pawel Czerwinski    https://unsplash.com/photos/9qfTn6zW7bQ
+art-practice.jpg      业务领域      Ryan Shumway        https://unsplash.com/photos/-n5F3fH0lIY
+art-links.jpg         栏目入口      Pawel Czerwinski    https://unsplash.com/photos/C6rZgXbNxJk
+art-experience.jpg    执业经历      bady abbas          https://unsplash.com/photos/hxi_yRxODNc
+art-process.jpg       委托流程      Andrew Kliatskyi    https://unsplash.com/photos/tGpISgms6Yw
+art-contact.jpg       联系方式      Robin Schreiner     https://unsplash.com/photos/7y4858E8PfA
+
+更换图片：用同名文件替换即可（建议竖图，宽度不小于 1200 像素）。
+如改用其他来源的图片，请先确认其授权允许商业使用，并在此处更新记录。

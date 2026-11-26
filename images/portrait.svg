@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 700" width="560" height="700" role="img" aria-label="照片占位图">
+  <circle cx="280" cy="230" r="112" fill="#dedbcd"/>
+  <path d="M40 700c0-176 108-292 240-292s240 116 240 292z" fill="#dedbcd"/>
+  <text x="280" y="620" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" letter-spacing="6" fill="#7b7868">照片待替换</text>
+</svg>

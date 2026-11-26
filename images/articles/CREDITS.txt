@@ -1,0 +1,19 @@
+文章配图的来源与授权
+========================================
+
+以下图片均下载自 Pexels（https://www.pexels.com），下载时（2026-11-16）各图片页面
+标明适用 Pexels 许可（https://www.pexels.com/license/）。该许可允许免费用于商业及
+非商业用途，无需署名。
+
+网页中对图片作了轻微的降饱和处理，并统一裁剪为 16:9 显示；文件本身未作修改
+（仅由 Pexels 按宽度缩放压缩）。
+
+文件                  用于文章/页面                                 摄影者              图片页面
+boardroom.jpg         文章：胜诉后公司没钱可执行                      Jakub Zerdzicki     https://www.pexels.com/photo/38816548/
+construction.jpg      文章：微信里发出的一张“过程结算表”             （Pexels 作者）      https://www.pexels.com/photo/7245366/
+facade.jpg            文章：把贷来的钱转借给别人                      Alexander Mass      https://www.pexels.com/photo/34033451/
+arcade-sign.jpg       文章：口头说好退租、人也搬走了                  Possessed Photography https://www.pexels.com/photo/10902544/
+apartment.jpg         文章：用别人的名义买房                          Shahad              https://www.pexels.com/photo/32833615/
+
+更换图片：用同名文件替换即可（建议横版，宽度不小于 1200 像素）。
+如改用其他来源的图片，请先确认其授权允许商业使用，并在此处更新记录。

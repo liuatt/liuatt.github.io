@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="微信二维码占位图">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <g fill="none" stroke="#1f2527" stroke-width="7">
+    <rect x="22" y="22" width="44" height="44"/>
+    <rect x="154" y="22" width="44" height="44"/>
+    <rect x="22" y="154" width="44" height="44"/>
+  </g>
+  <text x="110" y="106" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#5d6466">微信二维码</text>
+  <text x="110" y="132" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="17" fill="#5d6466">待替换</text>
+</svg>

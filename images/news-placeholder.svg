@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="配图占位图">
+  <rect width="640" height="360" fill="#e3e0d2"/>
+  <g fill="none" stroke="#cbc8b9" stroke-width="1.5">
+    <path d="M0 250c80-40 150-40 230 0s160 40 240 0 130-36 170-22"/>
+    <path d="M0 280c80-40 150-40 230 0s160 40 240 0 130-36 170-22"/>
+    <path d="M0 310c80-40 150-40 230 0s160 40 240 0 130-36 170-22"/>
+  </g>
+  <text x="320" y="176" text-anchor="middle" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" letter-spacing="8" fill="#7b7868">配图待替换</text>
+</svg>
